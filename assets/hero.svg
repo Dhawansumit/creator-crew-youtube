@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Creator Crew for YouTube: Your AI content team for YouTube.">
+<style>
+
+  svg { --bg:#ffffff; --panel:#f6f7fb; --ink:#171923; --muted:#5f6577; --line:#dfe2ea; --soft:#eef0f6; }
+  @media (prefers-color-scheme: dark) {
+    svg { --bg:#0d1117; --panel:#161b22; --ink:#e6edf3; --muted:#9aa3b2; --line:#30363d; --soft:#1c222b; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+.orb{animation:float 9s ease-in-out infinite} .orb2{animation:float 11s ease-in-out infinite reverse}@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(18px,-14px)}}.blink{animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+</style><defs>
+<linearGradient id="hg" x1="0" y1="0" x2="100%" y2="100%"><stop offset="0.00" stop-color="#ff0033"/><stop offset="0.50" stop-color="#ff4e45"/><stop offset="1.00" stop-color="#b5179e"/></linearGradient>
+<linearGradient id="hgt" x1="0" y1="0" x2="100%" y2="0"><stop offset="0.00" stop-color="#ff0033"/><stop offset="0.50" stop-color="#ff4e45"/><stop offset="1.00" stop-color="#b5179e"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect x="0" y="0" width="1280" height="440" rx="26"/></clipPath>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter></defs>
+<g clip-path="url(#card)">
+<rect width="1280" height="440" fill="#0c0d14"/>
+<g filter="url(#blur)">
+<circle class="orb" cx="1000" cy="70" r="200" fill="#ff0033" opacity=".55"/>
+<circle class="orb2" cx="1190" cy="380" r="190" fill="#b5179e" opacity=".6"/>
+<circle class="orb" cx="720" cy="440" r="160" fill="#ff4e45" opacity=".4"/>
+</g>
+<rect x="64" y="58" width="326" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="80" y="68.16" width="18" height="13.68" rx="3.96" fill="none" stroke="url(#hgt)" stroke-width="1.6199999999999999"/><path d="M87.56,72.12 L92.24,75.0 L87.56,77.88 z" fill="url(#hgt)"/>
+<text x="108" y="81" font-size="13" font-weight="700" fill="#e8e9f2" letter-spacing="1.6">CLAUDE SKILLS  ·  FREE  ·  ANY LANGUAGE</text>
+<text x="62" y="170" font-size="76" font-weight="850" fill="#ffffff" letter-spacing="-2">Creator Crew</text>
+<text x="66" y="222" font-size="40" font-weight="750" fill="url(#hgt)">for YouTube</text>
+<text x="66" y="270" font-size="21" fill="#d9dbe6">Your AI content team for YouTube.</text>
+<text x="66" y="302" font-size="16" fill="#a7abbd">Scripts, titles, chapters, Shorts and retention, all checked by</text>
+<text x="66" y="326" font-size="16" fill="#a7abbd">real tools. You just upload.</text>
+<text x="66" y="388" font-size="34" font-weight="800" fill="#ffffff">11</text>
+<text x="66" y="410" font-size="13" fill="#a7abbd">skills</text>
+<text x="216" y="388" font-size="34" font-weight="800" fill="#ffffff">17</text>
+<text x="216" y="410" font-size="13" fill="#a7abbd">built-in tools</text>
+<text x="366" y="388" font-size="34" font-weight="800" fill="#ffffff">0</text>
+<text x="366" y="410" font-size="13" fill="#a7abbd">API keys</text>
+<rect x="800" y="50" width="410" height="230" rx="18" fill="url(#hg)"/>
+<rect x="800" y="50" width="410" height="230" rx="18" fill="#000" opacity=".25"/>
+<text x="826" y="138" font-size="38" font-weight="900" fill="#fff">6 HRS</text>
+<text x="826" y="184" font-size="38" font-weight="900" fill="#fff">→ 40 MIN</text>
+<circle cx="1130" cy="165" r="44" fill="#fff" opacity=".95"/>
+<path d="M1118,145 L1150,165 L1118,185 z" fill="#ff0033"/>
+<rect x="1140" y="246" width="54" height="22" rx="5" fill="#000" opacity=".8"/>
+<text x="1150" y="262" font-size="12" font-weight="700" fill="#fff">12:48</text>
+<text x="800" y="312" font-size="16" font-weight="700" fill="#fff">I Cut My Editing Time From 6 Hours to 40 Minutes</text>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.1200;0.1600;0.97;1"/><rect x="800" y="334" width="128" height="50" rx="12" fill="#ff0033"/><text x="814" y="353" font-size="10" font-weight="800" fill="#fff" opacity=".7" letter-spacing="1.2">TITLE</text><text x="814" y="374" font-size="16" font-weight="800" fill="#fff">91 STRONG</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.2400;0.2800;0.97;1"/><rect x="940" y="334" width="128" height="50" rx="12" fill="#ffffff"/><text x="954" y="353" font-size="10" font-weight="800" fill="#0c0d14" opacity=".7" letter-spacing="1.2">CHAPTERS</text><text x="954" y="374" font-size="16" font-weight="800" fill="#0c0d14">4 valid</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.3600;0.4000;0.97;1"/><rect x="1080" y="334" width="128" height="50" rx="12" fill="#22c55e"/><text x="1094" y="353" font-size="10" font-weight="800" fill="#05230f" opacity=".7" letter-spacing="1.2">SHORTS</text><text x="1094" y="374" font-size="16" font-weight="800" fill="#05230f">3 found</text></g>
+</g></svg>

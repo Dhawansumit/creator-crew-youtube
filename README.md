@@ -1,129 +1,158 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Creator Crew for YouTube: your AI content team">
+</p>
 
-# Creator Crew for YouTube
+<p align="center">
+  <a href="#-get-started-in-60-seconds"><img src="https://img.shields.io/badge/Install-in%2060%20seconds-ff0033?style=for-the-badge" alt="Install in 60 seconds"></a>
+  <a href="#-see-it-work"><img src="https://img.shields.io/badge/See%20it-work-1f2330?style=for-the-badge" alt="See it work"></a>
+  <a href="#-meet-your-crew"><img src="https://img.shields.io/badge/Meet%20the-crew-1f2330?style=for-the-badge" alt="Meet the crew"></a>
+</p>
 
-**An AI content team for your YouTube channel, running inside Claude.**
+<p align="center">
+  <img src="https://img.shields.io/badge/license-MIT-ff0033" alt="MIT">
+  <img src="https://img.shields.io/badge/Claude-skills-0f9d8a" alt="Claude skills">
+  <img src="https://img.shields.io/badge/API%20keys-none-2f6fe4" alt="No API keys">
+  <img src="https://img.shields.io/badge/language-any-6d4aff" alt="Any language">
+  <img src="https://img.shields.io/badge/tests-passing-22c55e" alt="Tests passing">
+</p>
 
-Eleven skills that plan your week around the hours you have, write scripts with scored hooks, pair titles with thumbnails, build valid chapters, find the Shorts hiding in your long videos, turn a transcript into an edit list, and read your retention graph. In your voice, in your language.
+<p align="center"><b>11 Claude skills that plan, write, check and improve your YouTube content.<br>
+In your voice. In your language. You approve everything, you post.</b></p>
 
-![License: MIT](https://img.shields.io/badge/license-MIT-6d4aff)
-![Claude skills](https://img.shields.io/badge/Claude-skills-0f9d8a)
-![No API keys](https://img.shields.io/badge/API%20keys-none-2f6fe4)
-![Any language](https://img.shields.io/badge/language-any-d93b62)
+<br>
 
-<img src="assets/crew-flow.svg" alt="How the Creator Crew YouTube agents work together" width="100%">
+## ✨ See it work
 
-</div>
+<p align="center"><img src="assets/demo.svg" width="100%" alt="The crew scoring hooks and checking a draft"></p>
 
-## Start here (2 minutes, no coding)
+<p align="center"><sub>Every score above is calculated by the toolkit that ships in this repo. Run it yourself and get the same numbers.</sub></p>
 
-**1. Install.** Pick whichever matches how you use Claude:
+## 🚀 Get started in 60 seconds
 
-| You use | Do this |
-|---|---|
-| **Claude Code** (terminal or desktop app) | Type `/plugin marketplace add Dhawansumit/creator-crew-youtube` then `/plugin install creator-crew-youtube@creator-crew-youtube` |
-| **Claude Code, the lazy way** | Paste `https://github.com/Dhawansumit/creator-crew-youtube` into Claude and say *"install these skills"* |
-| **Manual** | `git clone https://github.com/Dhawansumit/creator-crew-youtube.git` then copy everything in `skills/` into `~/.claude/skills/` |
-
-**2. Set up once.** Type `/crew`. Claude asks two short rounds of questions (what you post about, who for,
-which language, your timezone, how many hours a week) and asks for 2 or 3 of your own posts so it learns how
-you sound. You only do this once: every skill reads the same profile.
-
-**3. Just ask.** Commands are optional. Plain sentences work:
-
-> *"find the Shorts in this transcript and write a new first line for each"*
-
-Nothing is ever posted for you. The crew drafts, checks and plans. You post.
-
-## The 11 skills
-
-| Skill | What it does |
-|---|---|
-| `/youtube-script` | One idea into a script: scored hooks, a cold open, retention beats, timed to your pace. |
-| `/youtube-package` | Title and thumbnail text as one pairing, ranked, with how the title reads on a phone. |
-| `/youtube-seo` | The description, the chapters, a few useful tags, and the searches this video should win. |
-| `/youtube-chapters` | Chapters from your transcript, checked against YouTube's rules so they actually show. |
-| `/youtube-shorts` | Finds self-contained Shorts inside a long video and writes a new first line for each. |
-| `/youtube-cuts` | An edit list from your transcript: dead air, filler and retakes, with timecodes. |
-| `/youtube-retention` | Reads your retention export: the opening drop, the sharp drops, the steady fade, and what you said there. |
-| `/youtube-trends` | Outlier videos in your niche, ranked against each channel's own median. |
-| `/youtube-plan` | A week that fits your hours: one main video, a lighter piece, Shorts cut from the main one. |
-| `/youtube-replies` | Sorts your comments, drafts replies, picks the one to pin, saves video ideas. |
-| `/youtube-review` | Reads your Studio export and ends with the one fix that matters most. |
-| `/crew` | Shared home base: your profile, the polish pass, and which skill to use next. |
-
-## Checked by real tools, not vibes
-
-Every pack ships `crew.py`, one toolkit with 17 commands. It runs on plain Python 3.8+ with no installs,
-no network and no API keys. The skills call it for you, but you can run it yourself too.
-
-Shorts are found inside your long videos from the transcript alone, with nothing uploaded:
+<p align="center"><img src="assets/steps.svg" width="100%" alt="Install, set up once, ask, you post"></p>
 
 ```
-$ python3 skills/crew/bin/crew.py shorts transcript.srt --count 2
-SHORTS HIDING IN THIS VIDEO  (20-55s, best first)
-
-1. 03:27 - 04:01  (34s)  score 88
-   opens with: "Here is the mistake that cost me two thousand subscribers."
-
-2. 03:04 - 03:27  (23s)  score 88
-   opens with: "Here is the mistake that cost me two thousand subscribers."
+/plugin marketplace add Dhawansumit/creator-crew-youtube
 ```
 
-Every draft also passes through the **polish** step before you see it. It removes AI filler phrases and
-the hidden characters that keyboards never type. Unlike simple find-and-replace cleaners, it **keeps** the
-joiners that emoji such as family and flag sequences need, and the ones that Hindi, Bengali, Arabic and
-other scripts use inside words:
-
 ```
-$ python3 skills/crew/bin/crew.py polish draft.txt --report
-We use solid tools, it's a big shift.
-
-------------------------------------------------------------
-POLISH REPORT  (language: en)
-  hidden characters removed: 0
-  typography fixes: 3
-       1 x em dash
-       2 x curly single quote
-  word swaps: 4
-       1 x "in today's fast-paced world" -> '(cut)'
-       1 x 'game-changer' -> 'big shift'
-       1 x 'leverage' -> 'use'
-       1 x 'robust' -> 'solid'
+/plugin install creator-crew-youtube@creator-crew-youtube
 ```
 
-## What makes Creator Crew different
+Then type **`/crew`** once. Claude asks what you post about, who it's for, your language and timezone,
+and asks for 2 or 3 of your own posts so it learns how you sound.
 
-- **Set up once.** Your voice, language and timezone live in one profile that every skill reads.
-- **Any language.** Set it in your profile, or override per request (*"write this one in Spanish"*). Checks that
-  only make sense in English are skipped, and the report says so.
-- **Your week lands in your calendar.** Plans export to a `.ics` file with reminders for Google, Apple or Outlook calendars.
-- **Learns from your own numbers.** Import the analytics export from the app; the crew compares each post with
-  *your* median, not someone else's follower count, and links results to the hook formulas you used.
-- **Real files, not just text.** Chapters are validated before you paste them, edit lists come with timecodes, and plans render to a calendar file.
-- **Honest by design.** No invented numbers, results or testimonials. Missing proof shows up as `{{your number}}`.
-- **Tested.** `python3 -m unittest discover tests` runs the toolkit's test suite.
+<details>
+<summary><b>Other ways to install</b></summary>
 
-## Your data stays yours
+- **Paste and go:** paste `https://github.com/Dhawansumit/creator-crew-youtube` into Claude Code and say *"install these skills"*.
+- **Manual:** `git clone https://github.com/Dhawansumit/creator-crew-youtube.git`, then copy everything in `skills/` into `~/.claude/skills/`.
 
-Everything the crew remembers lives in `~/.claude/creator/` on your own machine: your profile, a log of what you
-approved, your plan, trend notes and imported stats. Nothing is uploaded, and no social media login is ever needed.
+</details>
 
-## Tutorials
+**Then just ask.** No commands to memorise:
 
-Video walkthroughs (installing, first setup, and each skill) are coming soon and will be linked here.
+> *"write the script for my video on growing a channel from zero"*
+>
+> *"give me 5 title and thumbnail pairs for this video"*
+>
+> *"find the Shorts hiding in this transcript"*
+>
+> *"why are people leaving my video at minute 3?"*
 
-## FAQ
+## 🧑‍🤝‍🧑 Meet your crew
 
-**Does it post for me?** No. It never asks for your passwords. You stay in control of what goes out.
+<p align="center"><img src="assets/crew.svg" width="100%" alt="The skills, grouped by job"></p>
 
-**Do I need to know Python?** No. Claude runs the tools. You just talk to it.
+<details>
+<summary><b>What every skill does</b></summary>
 
-**Windows?** Yes, anywhere Claude Code and Python 3.8+ run.
+| | Skill | What it does |
+|---|---|---|
+| **Plan** | `/youtube-plan` | A week that fits your hours: one main video, a lighter piece, Shorts cut from the main one. |
+| | `/youtube-trends` | Outlier videos in your niche, ranked against each channel's own median. |
+| **Create** | `/youtube-script` | One idea into a script: scored hooks, a cold open, re-hooks, timed to your pace. |
+| | `/youtube-package` | Title and thumbnail text as one pairing, ranked, with how the title reads on a phone. |
+| | `/youtube-seo` | The description, the chapters, a few useful tags, and the searches this video should win. |
+| | `/youtube-chapters` | Chapters from your transcript, checked so YouTube accepts them. |
+| | `/youtube-shorts` | Finds self-contained Shorts inside a long video and writes a new first line for each. |
+| **Edit** | `/youtube-cuts` | An edit list from your transcript: dead air, filler and retakes, with timecodes. |
+| | `/youtube-replies` | Sorts your comments, drafts replies, picks the one to pin, saves video ideas. |
+| **Measure** | `/youtube-retention` | Reads your retention export: the opening drop, sharp drops, the steady fade. |
+| | `/youtube-review` | Reads your Studio export and ends with the one fix that matters most. |
+| **Home** | `/crew` | Your profile, the polish pass, and which skill to use next. |
 
-**Can I change the word lists or hook formulas?** Yes. They are plain JSON in `skills/crew/data/`, and you can add
-your own words in `~/.claude/creator/lexicon-<language>.json` without touching the repo.
+</details>
 
-## License
+## 🗣️ Sounds like you, not like AI
 
-MIT. See [LICENSE](LICENSE).
+<p align="center"><img src="assets/polish.svg" width="100%" alt="Before and after: AI-sounding draft versus a human draft"></p>
+
+Every draft goes through **polish** and **check** before you see it:
+
+- **Cuts the filler** that makes text sound generated ("leverage", "game-changer", "in today's fast-paced world"...).
+- **Fixes hidden characters** that keyboards never type, while **keeping** emoji sequences and the joiners that Hindi, Bengali, Arabic and other scripts need.
+- **Scores the result** from 0 to 100 and flags patterns that need a human touch, so the final version sounds like *you*.
+
+## 🔁 How the crew works together
+
+<p align="center"><img src="assets/crew-flow.svg" width="100%" alt="How the agents hand work to each other"></p>
+
+## 💡 Why creators pick Creator Crew
+
+<table>
+<tr><td width="33%" valign="top"><h3>🎬 Shorts found for you</h3>Self-contained clips spotted in your long videos, with timecodes.</td><td width="33%" valign="top"><h3>🏷️ Titles that pair</h3>Title and thumbnail checked as one unit, including the phone view.</td><td width="33%" valign="top"><h3>📑 Chapters that work</h3>Validated against YouTube's rules before you paste them.</td></tr>
+<tr><td width="33%" valign="top"><h3>✂️ Edit list in seconds</h3>Dead air, filler and retakes from your transcript, timecoded.</td><td width="33%" valign="top"><h3>📉 Retention explained</h3>Where viewers left, and what you were saying at that moment.</td><td width="33%" valign="top"><h3>🌍 Any language</h3>Script in yours, or switch per video.</td></tr>
+</table>
+
+## 🔒 Your data stays yours
+
+Everything the crew remembers lives in `~/.claude/creator/` on **your** machine: your profile, what you approved,
+your plan and your stats. Nothing is uploaded. No social media login is ever needed.
+
+## ❓ FAQ
+
+<details>
+<summary><b>Does it post for me?</b></summary>
+
+No. It never asks for your passwords and never posts. It drafts, checks and plans. You stay in control.
+</details>
+
+<details>
+<summary><b>Do I need to know how to code?</b></summary>
+
+No. Claude runs everything. You just talk to it in plain words.
+</details>
+
+<details>
+<summary><b>Does it work in my language?</b></summary>
+
+Yes. Set your language once in your profile, or ask for a different one on any request.
+Checks that only make sense in English are skipped automatically, and the report says so.
+</details>
+
+<details>
+<summary><b>Windows? Mac? Linux?</b></summary>
+
+All of them. Anywhere Claude Code and Python 3.8+ run. No installs, no API keys.
+</details>
+
+<details>
+<summary><b>Can I change the word lists or hook formulas?</b></summary>
+
+Yes. They are plain JSON files in `skills/crew/data/`. You can also add your own words in
+`~/.claude/creator/lexicon-<language>.json` without touching the repo.
+</details>
+
+## 🛠️ Under the hood
+
+The skills call `crew.py`, one toolkit with 17 commands on plain Python. Run `python3 skills/crew/bin/crew.py -h`
+to see them, and `python3 -m unittest discover tests` to run the test suite.
+
+## 📺 Tutorials
+
+Video walkthroughs are coming soon and will be linked here.
+
+<br>
+
+<p align="center"><sub>MIT licensed. See <a href="LICENSE">LICENSE</a>.</sub></p>
