@@ -1,0 +1,25 @@
+{
+  "name": "creator-crew-youtube",
+  "description": "Eleven Claude skills plus the shared crew toolkit that run a YouTube channel: scripts with scored hooks and timing, title and thumbnail pairing checks, SEO descriptions, validated chapters, Shorts found inside long videos, edit lists, retention analysis, trend ranking, a weekly plan exported to your calendar, comment replies and channel reviews.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Creator Crew",
+    "url": "https://github.com/Dhawansumit"
+  },
+  "homepage": "https://github.com/Dhawansumit/creator-crew-youtube",
+  "repository": "https://github.com/Dhawansumit/creator-crew-youtube",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "shorts",
+    "video",
+    "retention",
+    "claude",
+    "claude-skills",
+    "creator",
+    "content",
+    "social-media",
+    "humanizer",
+    "multilingual"
+  ]
+}
