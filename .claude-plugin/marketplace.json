@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "creator-crew-youtube",
-      "description": "Eleven Claude skills plus the shared crew toolkit that run a YouTube channel: scripts with scored hooks and timing, title and thumbnail pairing checks, SEO descriptions, validated chapters, Shorts found inside long videos, edit lists, retention analysis, trend ranking, a weekly plan exported to your calendar, comment replies and channel reviews.",
+      "description": "Twelve Claude skills plus the shared crew toolkit that run a YouTube channel: niche finder, scripts with scored hooks and timing, title and thumbnail pairing, SEO descriptions, validated chapters, Shorts found inside long videos, edit lists, retention analysis, trend ranking, a weekly plan exported to your calendar, comment replies and channel reviews.",
       "source": "./",
       "category": "productivity",
       "homepage": "https://github.com/Dhawansumit/creator-crew-youtube"

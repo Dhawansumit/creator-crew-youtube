@@ -15,8 +15,8 @@ description: >-
 or more scored pairs, plus a clear brief for the thumbnail picture. No image is
 generated: the brief tells the creator exactly what to shoot or design.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one). This skill uses `profile`, `title`, `polish`, `check`, `log`.
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found). This skill uses `profile`, `title`, `polish`, `check`, `log`.
 
 ## 1. Load the creator
 

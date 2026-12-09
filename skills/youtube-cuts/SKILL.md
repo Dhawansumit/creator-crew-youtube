@@ -15,8 +15,8 @@ description: >-
 cutting, with times precise enough to find in the timeline, how much shorter
 the video gets, and steps for their editor. The media file is never touched.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one). This skill uses `profile` and `cuts`.
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found). This skill uses `profile` and `cuts`.
 
 ## 1. Load the creator
 

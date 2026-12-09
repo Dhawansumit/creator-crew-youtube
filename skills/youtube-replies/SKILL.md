@@ -15,8 +15,8 @@ description: >-
 worth answering in the creator's voice, a pin suggestion with a reason, and
 a saved list of viewer questions that could become videos.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one). This skill uses `profile`, `polish`, `check`, `log`.
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found). This skill uses `profile`, `polish`, `check`, `log`.
 
 ## 1. Load the creator
 

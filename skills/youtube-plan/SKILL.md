@@ -15,8 +15,8 @@ description: >-
 time, format and working title, saved to `~/.claude/creator/plan.md` and turned
 into `plan.ics` for their calendar app.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one). This skill uses `profile`, `log`, `calendar`.
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found). This skill uses `profile`, `log`, `calendar`.
 
 ## 1. Load the creator
 

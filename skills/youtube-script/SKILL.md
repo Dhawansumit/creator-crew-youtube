@@ -16,8 +16,8 @@ description: >-
 alternatives, a re-hook roughly every minute to minute and a half, the main
 payoff placed on purpose, and a beat sheet that matches the length they asked for.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one). Uses `profile`, `hook`, `timing`, `polish`, `check`, `log`.
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found). Uses `profile`, `hook`, `timing`, `polish`, `check`, `log`.
 
 ## 1. Load the creator
 
@@ -130,6 +130,19 @@ When they ask for a Short, keep the same steps with these changes: score with
 re-hooks, put the payoff before the last few seconds, end on a line that echoes
 the opening so a replay feels seamless, and time it with
 `timing script.txt --platform short --target 40`. Log with `--format short`.
+
+## Want the finished video?
+
+If the user wants the video file made for them, save the approved script as a
+storyboard (spoken lines only, one per line; `[screen]` lines become notes):
+
+```bash
+python3 ../crew/bin/crew.py storyboard save script.txt
+```
+
+Then say "make the video": the **Creator Crew Video** skill (`crew-video`)
+picks it up and renders it with voice and captions (short or wide). If that skill is
+not installed, tell the user it is a separate free install.
 
 ## Never
 

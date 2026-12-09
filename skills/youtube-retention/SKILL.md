@@ -16,8 +16,8 @@ description: >-
 to the words on screen at that moment, and three fixes in the order that
 recovers the most viewers, for this video's next cousin.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one). This skill uses `profile` and `retention`.
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found). This skill uses `profile` and `retention`.
 
 ## 1. Load the creator
 

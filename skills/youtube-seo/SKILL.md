@@ -15,8 +15,8 @@ description: >-
 chapters if there is a transcript, a handful of tags with an honest note on how
 little they do, three target searches, and hashtags that will actually display.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one). This skill uses `profile`, `preview`, `chapters`, `polish`, `check`, `log`.
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found). This skill uses `profile`, `preview`, `chapters`, `polish`, `check`, `log`.
 
 ## 1. Load the creator
 

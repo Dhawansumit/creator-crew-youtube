@@ -16,8 +16,8 @@ description: >-
 baseline, what the winners have in common, and ONE fix to work on next, saved
 where `youtube-plan` will build the coming week around it.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one). This skill uses `profile`, `stats`, `log`, `report`.
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found). This skill uses `profile`, `stats`, `log`, `report`.
 
 ## 1. Load the creator
 

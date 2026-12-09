@@ -15,8 +15,8 @@ description: >-
 viewer would click, built from where the topic really changes and checked
 against the rules YouTube uses to display chapters.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one). This skill uses `profile`, `chapters`, `preview`, `polish`, `check`, `log`.
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found). This skill uses `profile`, `chapters`, `preview`, `polish`, `check`, `log`.
 
 ## 1. Load the creator
 

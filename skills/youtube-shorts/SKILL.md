@@ -15,8 +15,8 @@ description: >-
 points to the tenth of a second, a fresh opening line that scored well for a
 Short, a timing check, and a caption ready to paste.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one). This skill uses `profile`, `shorts`, `hook`, `timing`, `polish`, `check`, `log`.
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found). This skill uses `profile`, `shorts`, `hook`, `timing`, `polish`, `check`, `log`.
 
 ## 1. Load the creator
 
@@ -111,6 +111,19 @@ On yes, one line per approved Short:
 python3 ../crew/bin/crew.py log add --platform youtube --format short --skill youtube-shorts \
   --hook "Formula Name" --first-line "the new opener" --notes "from MAIN VIDEO at MM:SS"
 ```
+
+## Want the finished Short?
+
+If the user wants the video file made for them, save the approved script as a
+storyboard (spoken lines only, one per line; `[screen]` lines become notes):
+
+```bash
+python3 ../crew/bin/crew.py storyboard save script.txt
+```
+
+Then say "make the video": the **Creator Crew Video** skill (`crew-video`)
+picks it up and renders it with voice and captions (short). If that skill is
+not installed, tell the user it is a separate free install.
 
 ## Never
 

@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/tests-passing-22c55e" alt="Tests passing">
 </p>
 
-<p align="center"><b>11 Claude skills that plan, write, check and improve your YouTube content.<br>
+<p align="center"><b>12 Claude skills that plan, write, check and improve your YouTube content.<br>
 In your voice. In your language. You approve everything, you post.</b></p>
 
 <br>
@@ -52,6 +52,10 @@ and asks for 2 or 3 of your own posts so it learns how you sound.
 
 **Then just ask.** No commands to memorise:
 
+> *"I want to start a YouTube channel, help me pick a niche"*
+>
+> *"write a Short about my Wi-Fi going down and talking to my family"*
+>
 > *"write the script for my video on growing a channel from zero"*
 >
 > *"give me 5 title and thumbnail pairs for this video"*
@@ -59,6 +63,12 @@ and asks for 2 or 3 of your own posts so it learns how you sound.
 > *"find the Shorts hiding in this transcript"*
 >
 > *"why are people leaving my video at minute 3?"*
+
+## 🎬 Want the finished Short or video?
+
+Approve a script here, then say *"make the video"*. **[Creator Crew Video](https://github.com/Dhawansumit/creator-crew-video)**,
+a separate free skill, picks the script up and renders it on your computer: natural voice, captions that pop as
+you speak, background, thumbnail, every format at once.
 
 ## 🧑‍🤝‍🧑 Meet your crew
 
@@ -69,7 +79,8 @@ and asks for 2 or 3 of your own posts so it learns how you sound.
 
 | | Skill | What it does |
 |---|---|---|
-| **Plan** | `/youtube-plan` | A week that fits your hours: one main video, a lighter piece, Shorts cut from the main one. |
+| **Plan** | `/youtube-niche` | Not sure what your channel should be? Niche options checked against real outlier videos, one pick, ten first ideas. |
+| | `/youtube-plan` | A week that fits your hours: one main video, a lighter piece, Shorts cut from the main one. |
 | | `/youtube-trends` | Outlier videos in your niche, ranked against each channel's own median. |
 | **Create** | `/youtube-script` | One idea into a script: scored hooks, a cold open, re-hooks, timed to your pace. |
 | | `/youtube-package` | Title and thumbnail text as one pairing, ranked, with how the title reads on a phone. |
@@ -101,9 +112,20 @@ Every draft goes through **polish** and **check** before you see it:
 ## 💡 Why creators pick Creator Crew
 
 <table>
-<tr><td width="33%" valign="top"><h3>🎬 Shorts found for you</h3>Self-contained clips spotted in your long videos, with timecodes.</td><td width="33%" valign="top"><h3>🏷️ Titles that pair</h3>Title and thumbnail checked as one unit, including the phone view.</td><td width="33%" valign="top"><h3>📑 Chapters that work</h3>Validated against YouTube's rules before you paste them.</td></tr>
-<tr><td width="33%" valign="top"><h3>✂️ Edit list in seconds</h3>Dead air, filler and retakes from your transcript, timecoded.</td><td width="33%" valign="top"><h3>📉 Retention explained</h3>Where viewers left, and what you were saying at that moment.</td><td width="33%" valign="top"><h3>🌍 Any language</h3>Script in yours, or switch per video.</td></tr>
+<tr><td width="33%" valign="top"><h3>🎬 Shorts found for you</h3>Self-contained clips spotted in your long videos, with timecodes.</td><td width="33%" valign="top"><h3>🧭 Finds your niche</h3>Channel ideas checked against videos that beat their channel's usual.</td><td width="33%" valign="top"><h3>✂️ Edit list in seconds</h3>Dead air, filler and retakes from your transcript, timecoded.</td></tr>
+<tr><td width="33%" valign="top"><h3>📉 Retention explained</h3>Where viewers left, and what you were saying at that moment.</td><td width="33%" valign="top"><h3>🏷️ Titles that pair</h3>Title and thumbnail checked as one unit, including the phone view.</td><td width="33%" valign="top"><h3>🌍 Any language</h3>Script in yours, or switch per video.</td></tr>
 </table>
+
+## 🖥️ Where it works
+
+| Where | Works? |
+|---|---|
+| **Claude Code** in the terminal, the Claude desktop app (Code tab), VS Code or JetBrains, on **Windows, Mac or Linux** | ✅ Everything, including your saved profile |
+| **Claude Code on the web** (claude.ai/code) | ⚠️ Add the plugin from your claude.ai plugin settings. Writing and checks work; your profile is not kept on your computer |
+| **Claude chat** in the browser or desktop app (upload skills as a ZIP) | ⚠️ Writing and checks work; your profile is not remembered between chats |
+| **Phone apps** | ❌ Not supported for setup |
+
+<sub>Windows: Claude Code runs natively; installing Git for Windows is recommended. Python 3.8+ is needed for the built-in checks.</sub>
 
 ## 🔒 Your data stays yours
 
@@ -146,7 +168,7 @@ Yes. They are plain JSON files in `skills/crew/data/`. You can also add your own
 
 ## 🛠️ Under the hood
 
-The skills call `crew.py`, one toolkit with 17 commands on plain Python. Run `python3 skills/crew/bin/crew.py -h`
+The skills call `crew.py`, one toolkit with 18 commands on plain Python. Run `python3 skills/crew/bin/crew.py -h`
 to see them, and `python3 -m unittest discover tests` to run the test suite.
 
 ## 📺 Tutorials
