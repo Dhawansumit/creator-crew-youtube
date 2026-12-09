@@ -64,11 +64,12 @@ and asks for 2 or 3 of your own posts so it learns how you sound.
 >
 > *"why are people leaving my video at minute 3?"*
 
-## 🎬 Want the finished Short or video?
+## 🎬 Cinematic AI footage? Planned here.
 
-Approve a script here, then say *"make the video"*. **[Creator Crew Video](https://github.com/Dhawansumit/creator-crew-video)**,
-a separate free skill, picks the script up and renders it on your computer: natural voice, captions that pop as
-you speak, background, thumbnail, every format at once.
+Approve a script, and the crew also writes a **shot list with prompts** for Higgsfield, Google Flow or Veo,
+Kling or Runway (same character and look in every shot) plus the **voice-over text** for ElevenLabs.
+Then **[Creator Crew Video](https://github.com/Dhawansumit/creator-crew-video)**, a separate free skill, joins the clips
+with your voice-over and captions into a finished Short or video. It also edits your own recordings.
 
 ## 🧑‍🤝‍🧑 Meet your crew
 
